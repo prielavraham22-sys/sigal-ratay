@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סיגל רטיי, לק ג'ל ומבנה אנטומי ברחובות</title>
+<meta name="description" content="לק ג'ל, מבנה אנטומי, לק ג'ל ברגליים ובנייה בג'ל בשכונת מרמורק, רחובות. קביעת תור בוואטסאפ.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="סיגל רטיי, לק ג'ל ומבנה אנטומי ברחובות">
+<meta property="og:description" content="לק ג'ל, מבנה אנטומי ובנייה בג'ל בשכונת מרמורק. קביעת תור בוואטסאפ.">
+<meta property="og:image" content="og-image.jpg">
+<meta name="theme-color" content="#F7F0EB">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NailSalon", "name": "סיגל רטיי", "telephone": "+972527376697", "address": {"@type": "PostalAddress", "addressLocality": "רחובות", "addressCountry": "IL"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "10:00", "closes": "19:00"}], "priceRange": "₪120-₪300", "sameAs": ["https://www.instagram.com/sigal_ratay/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karantina:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Assistant:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* direction 2, black and nude: from Sigal's own profile photo (black blazer, nude tones) */
+  --porcelain:#F7F0EB;   /* page: warm ivory */
+  --milk:#FFFBF8;        /* raised surface */
+  --nude:#E9C9C3;        /* nude: actions and soft surfaces */
+  --nude-deep:#DDB4AC;   /* nude hover */
+  --bordeaux:#1E1B1A;    /* black: emphasis (name kept so all rules follow) */
+  --bordeaux-deep:#000000;
+  --mauve:#775E58;       /* decorative only */
+  --ink:#1E1B1A;         /* text */
+  --ink-soft:#6B5A55;    /* secondary text */
+  --hair:#E6D9D2;        /* rules */
+  --latin:"Cormorant Garamond",Georgia,serif;
+
+  --display:"Karantina","Frank Ruhl Libre",Georgia,serif;
+  --text:"Assistant","Heebo",system-ui,sans-serif;
+
+  --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px;
+  --ease-out:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-padding-bottom:96px}
+body{margin:0;background-color:var(--porcelain);
+     background-image:repeating-linear-gradient(45deg,rgba(30,27,26,.02) 0 1px,transparent 1px 4px),repeating-linear-gradient(-45deg,rgba(30,27,26,.016) 0 1px,transparent 1px 5px),linear-gradient(180deg,#E2E3E1 0,#ECE9E5 560px,var(--porcelain) 1150px);
+     background-repeat:repeat,repeat,no-repeat;color:var(--ink);font-family:var(--text);font-size:18px;line-height:1.65;
+     -webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--bordeaux);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--s3)}
+.skip{position:absolute;top:8px;right:8px;transform:translateY(-200%);background:var(--ink);color:#fff;padding:10px 16px;z-index:100;border-radius:6px}
+.skip:focus{transform:none}
+
+.demo-note{font-size:14px;color:var(--ink);background:var(--nude);padding:8px var(--s3);text-align:center}
+
+/* header */
+.top{display:flex;justify-content:flex-end;align-items:center;padding:var(--s3) 0}
+@media (max-width:760px){.top{display:none}}
+.brand{font-family:var(--latin);font-weight:500;font-size:36px;text-decoration:none;line-height:1;padding:6px 0;display:inline-block;letter-spacing:-.01em}
+.top nav{display:flex;gap:var(--s4);font-size:16px}
+.top nav a{text-decoration:none;color:var(--ink-soft);padding:10px 0}
+.top nav a:hover{color:var(--bordeaux)}
+@media (max-width:760px){.top nav{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;
+     font-weight:600;font-size:18px;text-decoration:none;cursor:pointer;touch-action:manipulation;
+     transition:background-color .18s var(--ease-out),transform .12s var(--ease-out)}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--nude);color:var(--ink);box-shadow:inset 0 0 0 1px #D2A9A1}
+.btn-primary:hover{background:var(--nude-deep)}
+.btn-sm{min-height:48px;padding:0 22px;font-size:17px}
+.btn svg{width:22px;height:22px;flex:none}
+.link{font-weight:600;color:var(--bordeaux);text-underline-offset:5px;padding:12px 4px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:var(--s6);align-items:center;padding-block:var(--s4) var(--s7)}
+.hero h1{font-size:clamp(60px,9.6vw,120px);letter-spacing:-.01em;margin-bottom:var(--s3)}
+.hero .intro{font-size:20px;color:var(--ink-soft);max-width:28em;margin-bottom:var(--s4)}
+.hero .actions{display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;gap:var(--s4);padding-block:var(--s1) var(--s6)}
+  .hero h1{font-size:clamp(57px,15.6vw,84px)}
+  .hero .intro{font-size:18px}
+}
+
+/* the before/after slider: the one bold element */
+.compare{margin:0}
+.ba{position:relative;aspect-ratio:5/6;border-radius:220px 220px 20px 20px;overflow:hidden;background:var(--nude);
+    --pos:40%;isolation:isolate;user-select:none;-webkit-user-select:none}
+.ba .layer{position:absolute;inset:0}
+.ba .layer svg,.ba .layer img{width:100%;height:100%;display:block}
+.ba .layer img{object-fit:cover;object-position:30% 22%;-webkit-user-drag:none;pointer-events:none}
+.ba .after{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba .divider{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none;z-index:2}
+.ba .knob{position:absolute;top:56%;left:clamp(34px,var(--pos),calc(100% - 34px));width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;
+          background:#fff;box-shadow:0 6px 18px rgba(30,27,26,.22);display:flex;align-items:center;justify-content:center;
+          pointer-events:auto;z-index:5;color:var(--bordeaux);cursor:grab;touch-action:none}
+.ba .knob::before{content:"";position:absolute;inset:-8px;border-radius:50%}  /* 76px touch area */
+.ba .knob.dragging{cursor:grabbing;transform:scale(1.06)}
+.ba .knob svg{pointer-events:none}
+.ba .knob svg{width:26px;height:26px}
+.ba .tag{position:absolute;bottom:14px;z-index:6;background:rgba(255,251,250,.92);color:var(--ink);font-size:14px;font-weight:600;
+         padding:0 18px;min-height:44px;border:0;border-radius:999px;pointer-events:auto;cursor:pointer;font-family:inherit;
+         display:inline-flex;align-items:center;touch-action:manipulation;transition:background-color .18s var(--ease-out)}
+.ba .tag:hover{background:#fff}
+.ba .tag[aria-pressed="true"]{background:var(--ink);color:var(--porcelain)}
+.ba .tag.b{right:18%}
+.ba .tag.a{left:18%}
+.ba{touch-action:auto}
+.ba input[type=range]{position:absolute;left:0;bottom:0;width:100%;height:44px;margin:0;opacity:0;pointer-events:none}
+.ba:has(input:focus-visible) .knob{outline:3px solid var(--bordeaux);outline-offset:3px}
+.compare figcaption{display:flex;justify-content:space-between;gap:var(--s2);margin-top:12px;font-size:15px;color:var(--ink-soft)}
+.compare figcaption.hint{justify-content:center;align-items:center;gap:10px;font-size:18px;font-weight:600;color:var(--ink);margin-top:16px}
+.compare figcaption.hint svg{width:22px;height:22px;flex:none}
+@media (max-width:860px){.ba{aspect-ratio:1/1;border-radius:180px 180px 20px 20px;max-width:460px;margin:0 auto}
+  .compare figcaption{max-width:460px;margin-inline:auto}}
+
+/* sections */
+.section{padding:var(--s7) 0;border-top:1px solid var(--hair)}
+.section h2{font-size:clamp(47px,6.5vw,73px);margin-bottom:var(--s3)}
+.lead{font-size:19px;color:var(--ink-soft);max-width:34em}
+@media (max-width:760px){.section{padding:var(--s6) 0}}
+
+/* structure explainer */
+.structure{display:grid;grid-template-columns:5fr 6fr;gap:var(--s6);align-items:center}
+.structure svg{width:100%;height:auto;display:block}
+.layers{list-style:none;padding:0;margin:var(--s4) 0 0;display:grid;gap:var(--s2)}
+.layers li{display:grid;grid-template-columns:32px 1fr;gap:var(--s2);align-items:start}
+.layers .n{width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-weight:600;font-size:15px;
+           display:flex;align-items:center;justify-content:center;margin-top:3px}
+.layers strong{display:block;font-weight:600}
+.layers span.d{color:var(--ink-soft);font-size:16.5px}
+@media (max-width:860px){.structure{grid-template-columns:1fr;gap:var(--s4)}.structure .diagram{order:2}}
+
+/* price menu: a salon menu, not cards */
+.menu{list-style:none;padding:0;margin:var(--s5) 0 0;max-width:760px}
+.menu li{padding:var(--s3) 0;border-bottom:1px solid var(--hair)}
+.menu li:first-child{border-top:1px solid var(--ink)}
+.menu .row{display:flex;align-items:baseline;gap:var(--s2)}
+.menu h3{font-size:36px}
+.menu .dots{flex:1;border-bottom:2px dotted var(--hair);transform:translateY(-6px);min-width:24px}
+.menu .price{font-weight:600;font-size:18px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu .price .todo{display:inline-block;min-width:3.2em;border-bottom:2px solid var(--bordeaux);color:var(--bordeaux);text-align:center}
+.menu p{color:var(--ink-soft);font-size:16.5px;margin-top:4px;max-width:36em}
+.menu-note{margin-top:var(--s3);font-size:15px;color:var(--ink-soft)}
+
+/* statement in her own words */
+.statement{background:var(--bordeaux);color:#fff8f6;border-top:0}
+.statement .wrap{display:grid;grid-template-columns:7fr 4fr;gap:var(--s5);align-items:end}
+.statement blockquote{margin:0;font-family:var(--display);font-size:clamp(57px,9vw,125px);line-height:.98}
+.statement .side p{color:var(--nude);font-size:18px}
+.statement .side p + p{margin-top:var(--s2)}
+@media (max-width:860px){.statement .wrap{grid-template-columns:1fr;gap:var(--s3)}}
+
+
+
+/* about */
+.statement .wrap{display:grid;grid-template-columns:5fr 7fr;gap:var(--s6);align-items:center}
+.portrait{margin:0;border-radius:200px 200px 20px 20px;overflow:hidden;aspect-ratio:600/587;max-width:460px}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.statement h2{color:var(--nude);font-size:clamp(36px,4.4vw,52px);margin-bottom:var(--s2)}
+.statement blockquote{font-size:clamp(57px,7.8vw,104px);margin-bottom:var(--s4)}
+.about-text p{color:var(--nude);font-size:18px;max-width:30em}
+.about-text p + p{margin-top:var(--s2)}
+.todo-light{border:1px dashed rgba(233,201,195,.55);border-radius:10px;padding:10px 14px}
+@media (max-width:860px){.statement .wrap{grid-template-columns:1fr;gap:var(--s4)}.portrait{max-width:340px;margin:0 auto}}
+
+/* rehab */
+.rehab{display:grid;grid-template-columns:5fr 7fr;gap:var(--s6);align-items:center}
+.rehab-text .lead + .lead{margin-top:var(--s2)}
+.rehab-text .btn{margin-top:var(--s3)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2)}
+.pair figure{margin:0}
+.pair img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:16px;display:block}
+.pair figcaption{margin-top:8px;font-size:15px;color:var(--ink-soft)}
+@media (max-width:860px){.rehab{grid-template-columns:1fr;gap:var(--s4)}}
+
+/* gallery (real photos) */
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:var(--s4)}
+.gallery figure{margin:0;aspect-ratio:1/1;overflow:hidden;border-radius:4px}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* reviews as chat bubbles */
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3);margin-top:var(--s4);align-items:start;max-width:none}
+.chat{background:var(--milk);border:1px solid var(--hair);border-radius:20px 20px 20px 6px;padding:18px 20px 12px;position:relative}
+.chat p{font-size:18px;line-height:1.55}
+.chat .t{display:block;text-align:left;font-size:13px;color:var(--ink-soft);margin-top:6px;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.reviews{grid-template-columns:1fr;max-width:520px}}
+
+/* english touches: one quiet italic line, never a label system */
+.kicker{font-family:var(--latin);font-style:italic;font-weight:500;font-size:clamp(30px,3.4vw,38px);color:var(--mauve);margin:0 0 var(--s1);line-height:1.1;letter-spacing:-.005em}
+.statement .kicker{color:var(--nude)}
+.sign{font-family:var(--latin);font-style:italic;font-size:20px;color:var(--ink)}
+
+/* faq */
+.faq{max-width:760px;margin-top:var(--s4);border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--hair)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--s2);
+             min-height:64px;font-size:19px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{width:20px;height:20px;flex:none;color:var(--bordeaux);transition:transform .2s var(--ease-out)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details p{padding-bottom:var(--s3);color:var(--ink-soft);max-width:36em}
+.todo-text{color:var(--bordeaux)}
+
+/* close */
+.close{padding:var(--s7) 0 var(--s6);border-top:1px solid var(--hair)}
+.close .wrap{display:grid;grid-template-columns:1fr auto;gap:var(--s4);align-items:end}
+.close h2{font-size:clamp(57px,9vw,114px)}
+.close .where{margin-top:var(--s2);color:var(--ink-soft)}
+.close .actions{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s1)}
+@media (max-width:760px){.close .wrap{grid-template-columns:1fr}}
+
+footer{padding:var(--s4) 0 var(--s5);font-size:15px;color:var(--ink-soft)}
+footer a{display:inline-block;padding:10px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);flex-wrap:wrap;border-top:1px solid var(--hair);padding-top:var(--s3)}
+
+/* mobile sticky booking */
+.sticky{position:fixed;inset-inline:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+        background:rgba(247,240,235,.96);border-top:1px solid var(--hair);display:none;
+        transform:translateY(110%);visibility:hidden;transition:transform .25s var(--ease-out),visibility 0s linear .25s}
+.sticky.on{transform:none;visibility:visible;transition:transform .25s var(--ease-out),visibility 0s}
+.sticky .btn{width:100%}
+@media (max-width:760px){.sticky{display:block}body{padding-bottom:84px}}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-drag" viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="wrap">
+  <header class="top">
+    <nav aria-label="ניווט באתר">
+      <a href="#structure">מבנה אנטומי</a>
+      <a href="#prices">מחירון</a>
+      <a href="#faq">שאלות</a>
+      <a href="#book">קביעת תור</a>
+    </nav>
+  </header>
+</div>
+
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <p class="kicker"><span lang="en" dir="ltr">nails by sigal</span></p>
+      <h1>ציפורניים שנבנות נכון, מהבסיס.</h1>
+      <p class="intro">מניקוריסטית בשכונת מרמורק ברחובות.<br>לק ג'ל, מבנה אנטומי, לק ג'ל ברגליים ובנייה בג'ל.</p>
+      <div class="actions">
+        <a class="btn btn-primary cta-watch" href="https://wa.me/972527376697?text=%D7%94%D7%99%D7%99%20%D7%A1%D7%99%D7%92%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>לקבוע תור בוואטסאפ</a>
+        <a class="link" href="#prices">למחירון</a>
+      </div>
+    </div>
+
+    <figure class="compare">
+      <div class="ba" id="ba">
+        <div class="layer before"><img src="images/before.jpg" width="750" height="1000" alt="לפני: ציפורניים טבעיות, קצרות ובלי לק" fetchpriority="high"></div>
+        <div class="layer after"><img src="images/after.jpg" width="750" height="1000" alt="אחרי: ציפורניים מרובעות בלק ג'ל בורדו, עם שתי ציפורניים בצבע ורוד ושוליים בורדו"></div>
+        <button type="button" class="tag b" data-to="0" aria-pressed="false" aria-label="להציג את כל תמונת הלפני">לפני</button>
+        <button type="button" class="tag a" data-to="100" aria-pressed="false" aria-label="להציג את כל תמונת האחרי">אחרי</button>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="knob" id="ba-knob" aria-hidden="true"><svg><use href="#i-drag"/></svg></div>
+        <input type="range" min="0" max="100" value="40" dir="ltr" id="ba-range"
+               aria-label="השוואת לפני ואחרי. הזיזי שמאלה וימינה כדי לראות יותר מכל צד">
+      </div>
+      <figcaption class="hint"><svg aria-hidden="true"><use href="#i-drag"/></svg><span>גררי את העיגול כדי להשוות</span></figcaption>
+    </figure>
+  </div>
+
+  <section class="section" id="structure" aria-labelledby="structure-h">
+    <div class="wrap structure">
+      <div>
+        <h2 id="structure-h">מה זה מבנה אנטומי?</h2>
+        <p class="lead">שכבת ג'ל סמיכה שמפסלים על הציפורן לפני הצבע.<br>היא מיישרת שקעים ומחזקת את הציפורן, ולכן הלק יושב חלק ומחזיק יותר זמן.</p>
+        <ol class="layers">
+          <li><span class="n" aria-hidden="true">1</span><div><strong>הכנה של הציפורן הטבעית</strong><span class="d">ניקוי, סידור הקטיקולה ושיוף עדין.</span></div></li>
+          <li><span class="n" aria-hidden="true">2</span><div><strong>שכבת המבנה</strong><span class="d">שכבת מבנה אנטומי, ללא בליטות וגבעות, בכמות נכונה ובלי להעמיס על הציפורן.</span></div></li>
+          <li><span class="n" aria-hidden="true">3</span><div><strong>לק ג'ל בצבע שבחרת</strong><span class="d">על בסיס חלק, בלי בליטות.</span></div></li>
+          <li><span class="n" aria-hidden="true">4</span><div><strong>שכבת גימור</strong><span class="d">שכבת טופ עם ברק ששומרת על הלק ג'ל.</span></div></li>
+        </ol>
+      </div>
+      <div class="diagram"><svg viewBox="0 30 570 220" role="img" aria-label="חתך של ציפורן מהצד: ציפורן טבעית, שכבת מבנה שעבה יותר באמצע, שכבת צבע ושכבת גימור"><path d="M20 260 L20 199 Q20 171 70 171 L70.0 171.0 L80.8 168.0 L91.5 165.1 L102.2 162.1 L113.0 159.2 L123.8 156.4 L134.5 153.7 L145.2 151.0 L156.0 148.5 L166.8 146.1 L177.5 143.8 L188.2 141.7 L199.0 139.8 L209.8 138.0 L220.5 136.4 L231.2 135.0 L242.0 133.8 L252.8 132.8 L263.5 132.0 L274.2 131.5 L285.0 131.1 L295.8 131.0 L306.5 131.1 L317.2 131.4 L328.0 132.0 L338.8 132.7 L349.5 133.7 L360.2 134.9 L371.0 136.3 L381.8 137.8 L392.5 139.6 L403.2 141.5 L414.0 143.6 L424.8 145.9 L435.5 148.3 L446.2 150.8 L457.0 153.4 L467.8 156.1 L478.5 158.9 L489.2 161.8 L500.0 164.7 Q545 165 550 205 L550 260 Z" fill="#dcae93"/><path d="M70.0 160.0 L80.8 157.0 L91.5 154.1 L102.2 151.1 L113.0 148.2 L123.8 145.4 L134.5 142.7 L145.2 140.0 L156.0 137.5 L166.8 135.1 L177.5 132.8 L188.2 130.7 L199.0 128.8 L209.8 127.0 L220.5 125.4 L231.2 124.0 L242.0 122.8 L252.8 121.8 L263.5 121.0 L274.2 120.5 L285.0 120.1 L295.8 120.0 L306.5 120.1 L317.2 120.4 L328.0 121.0 L338.8 121.7 L349.5 122.7 L360.2 123.9 L371.0 125.3 L381.8 126.8 L392.5 128.6 L403.2 130.5 L414.0 132.6 L424.8 134.9 L435.5 137.3 L446.2 139.8 L457.0 142.4 L467.8 145.1 L478.5 147.9 L489.2 150.8 L500.0 153.7 L500.0 163.7 L489.2 160.8 L478.5 157.9 L467.8 155.1 L457.0 152.4 L446.2 149.8 L435.5 147.3 L424.8 144.9 L414.0 142.6 L403.2 140.5 L392.5 138.6 L381.8 136.8 L371.0 135.3 L360.2 133.9 L349.5 132.7 L338.8 131.7 L328.0 131.0 L317.2 130.4 L306.5 130.1 L295.8 130.0 L285.0 130.1 L274.2 130.5 L263.5 131.0 L252.8 131.8 L242.0 132.8 L231.2 134.0 L220.5 135.4 L209.8 137.0 L199.0 138.8 L188.2 140.7 L177.5 142.8 L166.8 145.1 L156.0 147.5 L145.2 150.0 L134.5 152.7 L123.8 155.4 L113.0 158.2 L102.2 161.1 L91.5 164.1 L80.8 167.0 L70.0 170.0 Z" fill="#f2dcd6"/><path d="M70.0 152.8 L80.8 149.0 L91.5 145.1 L102.2 141.0 L113.0 136.6 L123.8 132.1 L134.5 127.5 L145.2 122.7 L156.0 117.9 L166.8 113.0 L177.5 108.3 L188.2 103.8 L199.0 99.5 L209.8 95.8 L220.5 92.5 L231.2 89.9 L242.0 88.0 L252.8 86.8 L263.5 86.4 L274.2 86.8 L285.0 87.8 L295.8 89.5 L306.5 91.7 L317.2 94.4 L328.0 97.4 L338.8 100.6 L349.5 104.0 L360.2 107.4 L371.0 110.8 L381.8 114.3 L392.5 117.6 L403.2 120.9 L414.0 124.1 L424.8 127.2 L435.5 130.3 L446.2 133.4 L457.0 136.4 L467.8 139.4 L478.5 142.5 L489.2 145.5 L500.0 148.5 L500.0 153.7 L489.2 150.8 L478.5 147.9 L467.8 145.1 L457.0 142.4 L446.2 139.8 L435.5 137.3 L424.8 134.9 L414.0 132.6 L403.2 130.5 L392.5 128.6 L381.8 126.8 L371.0 125.3 L360.2 123.9 L349.5 122.7 L338.8 121.7 L328.0 121.0 L317.2 120.4 L306.5 120.1 L295.8 120.0 L285.0 120.1 L274.2 120.5 L263.5 121.0 L252.8 121.8 L242.0 122.8 L231.2 124.0 L220.5 125.4 L209.8 127.0 L199.0 128.8 L188.2 130.7 L177.5 132.8 L166.8 135.1 L156.0 137.5 L145.2 140.0 L134.5 142.7 L123.8 145.4 L113.0 148.2 L102.2 151.1 L91.5 154.1 L80.8 157.0 L70.0 160.0 Z" fill="#e9c4bd"/><path d="M70.0 142.8 L80.8 139.0 L91.5 135.1 L102.2 131.0 L113.0 126.6 L123.8 122.1 L134.5 117.5 L145.2 112.7 L156.0 107.9 L166.8 103.0 L177.5 98.3 L188.2 93.8 L199.0 89.5 L209.8 85.8 L220.5 82.5 L231.2 79.9 L242.0 78.0 L252.8 76.8 L263.5 76.4 L274.2 76.8 L285.0 77.8 L295.8 79.5 L306.5 81.7 L317.2 84.4 L328.0 87.4 L338.8 90.6 L349.5 94.0 L360.2 97.4 L371.0 100.8 L381.8 104.3 L392.5 107.6 L403.2 110.9 L414.0 114.1 L424.8 117.2 L435.5 120.3 L446.2 123.4 L457.0 126.4 L467.8 129.4 L478.5 132.5 L489.2 135.5 L500.0 138.5 L500.0 148.5 L489.2 145.5 L478.5 142.5 L467.8 139.4 L457.0 136.4 L446.2 133.4 L435.5 130.3 L424.8 127.2 L414.0 124.1 L403.2 120.9 L392.5 117.6 L381.8 114.3 L371.0 110.8 L360.2 107.4 L349.5 104.0 L338.8 100.6 L328.0 97.4 L317.2 94.4 L306.5 91.7 L295.8 89.5 L285.0 87.8 L274.2 86.8 L263.5 86.4 L252.8 86.8 L242.0 88.0 L231.2 89.9 L220.5 92.5 L209.8 95.8 L199.0 99.5 L188.2 103.8 L177.5 108.3 L166.8 113.0 L156.0 117.9 L145.2 122.7 L134.5 127.5 L123.8 132.1 L113.0 136.6 L102.2 141.0 L91.5 145.1 L80.8 149.0 L70.0 152.8 Z" fill="#A9746B"/><path d="M70.0 136.8 L80.8 133.0 L91.5 129.1 L102.2 125.0 L113.0 120.6 L123.8 116.1 L134.5 111.5 L145.2 106.7 L156.0 101.9 L166.8 97.0 L177.5 92.3 L188.2 87.8 L199.0 83.5 L209.8 79.8 L220.5 76.5 L231.2 73.9 L242.0 72.0 L252.8 70.8 L263.5 70.4 L274.2 70.8 L285.0 71.8 L295.8 73.5 L306.5 75.7 L317.2 78.4 L328.0 81.4 L338.8 84.6 L349.5 88.0 L360.2 91.4 L371.0 94.8 L381.8 98.3 L392.5 101.6 L403.2 104.9 L414.0 108.1 L424.8 111.2 L435.5 114.3 L446.2 117.4 L457.0 120.4 L467.8 123.4 L478.5 126.5 L489.2 129.5 L500.0 132.5 L500.0 138.5 L489.2 135.5 L478.5 132.5 L467.8 129.4 L457.0 126.4 L446.2 123.4 L435.5 120.3 L424.8 117.2 L414.0 114.1 L403.2 110.9 L392.5 107.6 L381.8 104.3 L371.0 100.8 L360.2 97.4 L349.5 94.0 L338.8 90.6 L328.0 87.4 L317.2 84.4 L306.5 81.7 L295.8 79.5 L285.0 77.8 L274.2 76.8 L263.5 76.4 L252.8 76.8 L242.0 78.0 L231.2 79.9 L220.5 82.5 L209.8 85.8 L199.0 89.5 L188.2 93.8 L177.5 98.3 L166.8 103.0 L156.0 107.9 L145.2 112.7 L134.5 117.5 L123.8 122.1 L113.0 126.6 L102.2 131.0 L91.5 135.1 L80.8 139.0 L70.0 142.8 Z" fill="#fbf3f3"/><g><circle cx="448" cy="170" r="15" fill="#1E1B1A"/><text x="448" y="175" text-anchor="middle" font-size="17" fill="#fff" font-family="Assistant,sans-serif" font-weight="600">1</text></g><g><circle cx="251" cy="75" r="15" fill="#1E1B1A"/><text x="251" y="80" text-anchor="middle" font-size="17" fill="#fff" font-family="Assistant,sans-serif" font-weight="600">2</text></g><g><circle cx="362" cy="70" r="15" fill="#1E1B1A"/><text x="362" y="75" text-anchor="middle" font-size="17" fill="#fff" font-family="Assistant,sans-serif" font-weight="600">3</text></g><g><circle cx="139" cy="84" r="15" fill="#1E1B1A"/><text x="139" y="89" text-anchor="middle" font-size="17" fill="#fff" font-family="Assistant,sans-serif" font-weight="600">4</text></g></svg></div>
+    </div>
+  </section>
+
+  <section class="section" id="prices" aria-labelledby="prices-h">
+    <div class="wrap">
+      <h2 id="prices-h">מחירון</h2>
+      <p class="lead">המחיר ידוע לפני שמתיישבים.<br>תשלום בפייבוקס או במזומן.</p>
+      <ul class="menu">
+        <li><div class="row"><h3>לק ג'ל מבנה אנטומי</h3><span class="dots" aria-hidden="true"></span><span class="price"><bdi>140</bdi> ₪</span></div>
+            <p>פיסול הציפורן ולק ג'ל בצבע אחיד.</p></li>
+        <li><div class="row"><h3>לק ג'ל + שכבת חיזוק</h3><span class="dots" aria-hidden="true"></span><span class="price"><bdi>160</bdi> ₪</span></div>
+            <p>לק ג'ל עם שכבת חיזוק לציפורן.</p></li>
+        <li><div class="row"><h3>בנייה בטיפס ג'ל</h3><span class="dots" aria-hidden="true"></span><span class="price"><bdi>300</bdi> ₪</span></div>
+            <p>הארכה ועיצוב הציפורן בטיפס ג'ל.</p></li>
+        <li><div class="row"><h3>לק ג'ל רגליים</h3><span class="dots" aria-hidden="true"></span><span class="price"><bdi>120</bdi> ₪</span></div>
+            <p>לק ג'ל בציפורני הרגליים.</p></li>
+        <li><div class="row"><h3>קישוטים מורכבים</h3><span class="dots" aria-hidden="true"></span><span class="price"><bdi dir="ltr">10–40</bdi> ₪</span></div>
+            <p>תוספת לטיפול, לפי הקישוט.</p></li>
+        <li><div class="row"><h3>תיקון ציפורן שבורה או סדק</h3><span class="dots" aria-hidden="true"></span><span class="price"><bdi>10</bdi> ₪</span></div>
+            <p>לכל ציפורן.</p></li>
+      </ul>
+      <p class="menu-note">טיפול לוקח שעה עד שעה וחצי, תלוי בקישוטים.<br>הסרת לק ג'ל, גם ממקום אחר, בלי תשלום נוסף.</p>
+    </div>
+  </section>
+
+  <section class="section statement" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <figure class="portrait"><img src="images/sigal.jpg" width="600" height="587" alt="סיגל רטיי מחזיקה שני בקבוקי לק ג'ל ליד הפנים ומחייכת" loading="lazy" decoding="async"></figure>
+      <div class="about-text">
+        <p class="kicker"><span lang="en" dir="ltr">hello, I'm Sigal</span></p>
+        <h2 id="about-h">אני סיגל.</h2>
+        <blockquote>דיוק, סטריליות<br>וסטנדרט גבוה.</blockquote>
+        <p>מניקוריסטית ברחובות.<br>לק ג'ל, מבנה אנטומי, לק ג'ל ברגליים, בנייה בג'ל ושיקום ציפורניים.</p>
+        <p>אני בתחום כבר למעלה משנה.<br>מי שמגיעה אליי יודעת שלפני הכל באות סטריליות ובריאות הציפורן, ואיתן דיוק ואסתטיקה.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rehab" aria-labelledby="rehab-h">
+    <div class="wrap rehab">
+      <div class="rehab-text">
+        <h2 id="rehab-h">שיקום ציפורניים</h2>
+        <p class="lead">לקוחה הגיעה אליי עם ציפורניים כסוסות ועור פצוע מסביב.<br>התחלנו תהליך שיקום, והיא יצאה ממני עם הבטחה שהיא לא מכניסה ידיים לפה.</p>
+        <p class="lead">אחרי כמה חודשים של שיקום: ציפורניים נשיות ויפות, כמו שהיא אוהבת.</p>
+        <a class="btn btn-primary btn-sm" href="https://wa.me/972527376697?text=%D7%94%D7%99%D7%99%20%D7%A1%D7%99%D7%92%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A7%D7%95%D7%9D%20%D7%A6%D7%99%D7%A4%D7%95%D7%A8%D7%A0%D7%99%D7%99%D7%9D" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>לשאול אותי על שיקום</a>
+      </div>
+      <div class="pair">
+        <figure><img src="images/rehab-before.jpg" width="600" height="600" alt="לפני השיקום: ציפורניים קצרות וכסוסות עם עור פצוע סביבן" loading="lazy" decoding="async"><figcaption>בהתחלה</figcaption></figure>
+        <figure><img src="images/rehab-after.jpg" width="600" height="600" alt="אחרי כמה חודשים של שיקום: ציפורניים ארוכות בצורת שקד בגוון ניוד" loading="lazy" decoding="async"><figcaption>אחרי כמה חודשים</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="work-h">
+    <div class="wrap">
+      <p class="kicker"><span lang="en" dir="ltr">the work</span></p>
+      <h2 id="work-h">עבודות</h2>
+      <p class="lead">כמה מהעבודות האחרונות שלי.</p>
+      <div class="gallery">
+        <figure><img src="images/w16.jpg" width="520" height="520" alt="לק ג'ל ורוד חלבי בצורת שקד" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w01.jpg" width="520" height="520" alt="לק ג'ל אדום בציפורניים קצרות" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w07.jpg" width="520" height="520" alt="פרנץ' לבן בציפורניים ארוכות מרובעות" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w15.jpg" width="520" height="520" alt="לק ג'ל ורוד חלבי בציפורניים מרובעות" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w06.jpg" width="520" height="520" alt="לק ג'ל אדום בשתי ידיים" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w02.jpg" width="520" height="520" alt="פרנץ' לבן על בסיס ורוד" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w14.jpg" width="520" height="520" alt="לק ג'ל אדום בציפורניים ארוכות" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w00.jpg" width="520" height="520" alt="פרנץ' לבן בציפורניים קצרות" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w10.jpg" width="520" height="520" alt="לק ג'ל ניוד עם קישוט עדין" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w13.jpg" width="520" height="520" alt="פרנץ' לבן בציפורניים בצורת שקד" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w03.jpg" width="520" height="520" alt="לק ג'ל חום-מוקה בציפורניים קצרות" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w05.jpg" width="520" height="520" alt="לק ג'ל ניוד ורדרד בצורת שקד" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w09.jpg" width="520" height="520" alt="לק ג'ל ניוד בציפורניים קצרות" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w11.jpg" width="520" height="520" alt="לק ג'ל ניוד בציפורניים מרובעות" loading="lazy" decoding="async"></figure>
+        <figure><img src="images/w08.jpg" width="520" height="520" alt="לק ג'ל ניוד ורדרד עדין" loading="lazy" decoding="async"></figure>
+      </div>
+      <p style="margin-top:var(--s4)"><a class="btn btn-primary btn-sm" href="https://www.instagram.com/sigal_ratay/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>לעוד עבודות באינסטגרם</a></p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="rev-h">
+    <div class="wrap">
+      <h2 id="rev-h">מה לקוחות כותבות</h2>
+      <p class="lead">הודעות שקיבלתי מלקוחות.</p>
+      <div class="reviews">
+        <div class="chat"><p>היי, מה שלומך? תקשיבי, לק מחזיק מדהים, הייתי בחו"ל, עשיתי טרקים והוא עדיין כמו חדש :) אני אשמח לחדש רק בגלל האורך שמפריע לי, מתי יש לך זמן פנוי?</p><span class="t">15:30</span></div>
+        <div class="chat"><p>אמאלה ואת לא מבינה איזה מבסוטה אני מהציפורנים, אפילו אינג'רה אכלתי עם כפפות</p><span class="t">20:54</span></div>
+        <div class="chat"><p>אמא שהציפורנים שלי הכי יפות בעולם!!!</p><span class="t">15:28</span></div>
+      </div>
+      <p class="menu-note">הודעות אמיתיות.<br>השמות הוסרו.</p>
+    
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <h2 id="faq-h">שאלות שחוזרות</h2>
+      <div class="faq">
+        <details><summary>אני צריכה מבנה אנטומי?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>הוא מתאים במיוחד לציפורניים דקות, שבירות או לא אחידות.<br>בתור הראשון בודקים יחד מה מתאים לך.</p></details>
+        <details><summary>כמה זמן לוקח טיפול?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>שעה עד שעה וחצי, תלוי אם יש קישוטים.</p></details>
+        <details><summary>כמה זמן הלק מחזיק?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>חודש ואפילו יותר.<br>כדי לשמור על בריאות הציפורן, אני ממליצה לחזור למילוי אחרי שלושה שבועות.</p></details>
+        <details><summary>אפשר להסיר אצלך לק ג'ל ממקום אחר?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>כן, בלי תשלום נוסף.</p></details>
+        <details><summary>מה קורה אם צריך לבטל?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>כדאי להודיע כמה שיותר מוקדם, ועד 24 שעות לפני התור.</p></details>
+        <details><summary>איך משלמים?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>בפייבוקס או במזומן.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" id="book" aria-labelledby="book-h">
+    <div class="wrap">
+      <div>
+        <p class="kicker"><span lang="en" dir="ltr">see you soon</span></p>
+        <h2 id="book-h">רוצה לקבוע?</h2>
+        <p class="where">שכונת מרמורק, רחובות.<br>הכתובת המדויקת נשלחת עם אישור התור.</p>
+        <p class="where">ראשון עד חמישי, <bdi dir="ltr">10:00–19:00</bdi></p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://wa.me/972527376697?text=%D7%94%D7%99%D7%99%20%D7%A1%D7%99%D7%92%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>לקבוע תור בוואטסאפ</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span><span class="sign" lang="en" dir="ltr">sigal. nail studio, Rehovot</span></span></div>
+</footer>
+
+<div class="sticky">
+  <a class="btn btn-primary" href="https://wa.me/972527376697?text=%D7%94%D7%99%D7%99%20%D7%A1%D7%99%D7%92%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%AA%D7%95%D7%A8" target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>לקבוע תור בוואטסאפ</a>
+</div>
+
+<script>
+(function(){
+  var ba=document.getElementById('ba'), r=document.getElementById('ba-range');
+  function set(v){ba.style.setProperty('--pos',v+'%');}
+  var touched=false;
+  r.addEventListener('input',function(){touched=true;set(r.value);});
+  set(r.value);
+  // drag anywhere on the picture (not only on the line); a tap moves the line there
+  var dragging=false;
+  function fromEvent(e){
+    var b=ba.getBoundingClientRect();
+    var v=Math.max(0,Math.min(100,(e.clientX-b.left)/b.width*100));
+    r.value=Math.round(v); set(v.toFixed(2));
+  }
+  var knob=document.getElementById('ba-knob');
+  knob.addEventListener('pointerdown',function(e){
+    e.preventDefault(); touched=true; dragging=true; knob.classList.add('dragging');
+    try{knob.setPointerCapture(e.pointerId);}catch(_){}
+  });
+  knob.addEventListener('pointermove',function(e){ if(dragging) fromEvent(e); });
+  function stop(){dragging=false; knob.classList.remove('dragging');}
+  knob.addEventListener('pointerup',stop); knob.addEventListener('pointercancel',stop);
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cur=function(){return parseFloat(getComputedStyle(ba).getPropertyValue('--pos'))||40;};
+  var anim=null, tags=ba.querySelectorAll('.tag');
+  function goTo(target){
+    if(anim) cancelAnimationFrame(anim);
+    var from=cur(), t0=null, dur=480;
+    function done(){set(target); r.value=target;}
+    if(reduce){done();return;}
+    function f(t){ if(!t0)t0=t; var p=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-p,3);
+      set((from+(target-from)*e).toFixed(2)); if(p<1) anim=requestAnimationFrame(f); else done(); }
+    anim=requestAnimationFrame(f);
+  }
+  tags.forEach(function(b){
+    b.addEventListener('click',function(){
+      touched=true;
+      var on=b.getAttribute('aria-pressed')==='true';
+      tags.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      if(on){goTo(40);} else {b.setAttribute('aria-pressed','true'); goTo(parseFloat(b.dataset.to));}
+    });
+  });
+  function clearTags(){tags.forEach(function(x){x.setAttribute('aria-pressed','false');}); if(anim) cancelAnimationFrame(anim);}
+  knob.addEventListener('pointerdown',clearTags); r.addEventListener('input',clearTags);
+  // one orchestrated moment: the handle nudges once to show it moves
+  if(!reduce){
+    var t0=null;
+    r.addEventListener('keydown',function(){touched=true;});
+    function step(t){
+      if(touched) return;
+      if(!t0) t0=t;
+      var p=(t-t0)/1400; if(p>1){set(40);r.value=40;return;}
+      var v=40+14*Math.sin(p*Math.PI*2)*(1-p);
+      set(v.toFixed(2)); requestAnimationFrame(step);
+    }
+    setTimeout(function(){requestAnimationFrame(step);},700);
+  }
+  // sticky booking bar: only when no other booking button is on screen
+  var bar=document.querySelector('.sticky'), seen=new Set();
+  var targets=[document.querySelector('.hero .btn-primary'),document.querySelector('.close .btn-primary')];
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){e.isIntersecting?seen.add(e.target):seen.delete(e.target);});
+      bar.classList.toggle('on',seen.size===0 && window.scrollY>200);
+    });
+    targets.forEach(function(t){io.observe(t);});
+    window.addEventListener('scroll',function(){bar.classList.toggle('on',seen.size===0 && window.scrollY>200);},{passive:true});
+  } else { bar.classList.add('on'); }
+})();
+</script>
+</body>
+</html>
